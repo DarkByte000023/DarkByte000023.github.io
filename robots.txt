@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://matinafzalzadeg1390-art.github.io/sitemap.xml
